@@ -1,4 +1,4 @@
-To configure how the **netlify-local serve** command will operate you can specify options within the `netlify.toml` file using the `plugins.local` namespace or alternatively, you can set these options via command line arguments. Additionally command line arguments will override `netlify.toml` options.
+To configure how the **netlify-local serve** command will operate you can specify options within the `netlify.toml` file using the `plugins.local` namespace, or alternatively, you can set these options via command line arguments. Additionally command line arguments will override `netlify.toml` options.
 
 ## Example
 
