@@ -38,6 +38,13 @@ Allows you to specify a webpack configuration file and process your files using 
 
 _There are no plans to support additional build tools._
 
+### **context**
+| argument | toml property | type | default |
+|----------|---------------|------|---------|
+| `-c --context` | - | string | current git branch |
+
+Allows you to specify which [**build context**](https://www.netlify.com/docs/netlify-toml-reference/#deploy-context) should be used.
+
 ### **static router**
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
