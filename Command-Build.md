@@ -12,3 +12,4 @@ To configure the **build** command you can use the following relevant [options](
 
  - [`--netlify`](https://github.com/8eecf0d2/netlify-local/wiki/Options#netlify)
  - [`--webpack`](https://github.com/8eecf0d2/netlify-local/wiki/Options#webpack-config)
+ - [`--context`](https://github.com/8eecf0d2/netlify-local/wiki/Options#context)
