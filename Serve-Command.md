@@ -14,7 +14,7 @@ Typically you can run the **serve** command without any arguments and it should 
 netlify-local serve
 ```
 
-To configure the **serve** command you can use the following [options](https://github.com/8eecf0d2/netlify-local/wiki/Options).
+To configure the **serve** command you can use the following relevant [options](https://github.com/8eecf0d2/netlify-local/wiki/Options).
 
  - [`--netlify`](https://github.com/8eecf0d2/netlify-local/wiki/Options#netlify)
  - [`--webpack`](https://github.com/8eecf0d2/netlify-local/wiki/Options#webpack-config)
