@@ -29,7 +29,7 @@ If for some odd reason you'd like to specify a `netlify.toml` configuration whic
 
 For obvious reasons it is redundant to specify the relative path to the `netlify.toml` from within the `netlify.toml`.
 
-### **config**
+### **webpack config**
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
 | `-w --webpack` | `plugins.webpack.config` | string | `undefined`|
