@@ -15,4 +15,4 @@ To configure the **build** command you can use the following relevant [options](
  - [`--context`](https://github.com/8eecf0d2/netlify-local/wiki/Options#context)
 
 ### Future
-In the _distant_ future it would be great to spin up a VM with Netlify's build image locally and execute commands within that context as [suggested by](https://github.com/8eecf0d2/netlify-local/issues/30) [**@jayvdb**](https://github.com/jayvdb)
+In the _distant_ future it would be great to spin up a VM with Netlify's build image locally and execute commands within that context as [suggested by](https://github.com/8eecf0d2/netlify-local/issues/30) [**@jayvdb**](https://github.com/jayvdb).
