@@ -32,7 +32,7 @@ For obvious reasons it is redundant to specify the relative path to the `netlify
 ### **webpack config**
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
-| `-w --webpack` | `plugins.webpack.config` | string | `undefined`|
+| `-w --webpack` | `plugins.local.webpack.config` | string | `undefined`|
 
 Allows you to specify a webpack configuration file and process your files using a [Webpack compiler](https://webpack.js.org/api/node/#watching).
 
@@ -48,28 +48,28 @@ Allows you to specify which [**build context**](https://www.netlify.com/docs/net
 ### **static router**
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
-| `-s --static` | `plugins.server.static` | boolean | `true`|
+| `-s --static` | `plugins.local.server.static` | boolean | `true`|
 
 Allows you to toggle the **static router** from being initialized.
 
 ### **lambda router** 
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
-| `-l --lambda` | `plugins.server.lambda` | boolean | `true`|
+| `-l --lambda` | `plugins.local.server.lambda` | boolean | `true`|
 
 Allows you to toggle the **lambda router** from being initialized.
 
 ### **port** 
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
-| `-p --port` | `plugins.server.port` | number | `9000`|
+| `-p --port` | `plugins.local.server.port` | number | `9000`|
 
 Allows you to set the port which the server should bind on.
 
 ### **certificates** 
 | argument | toml property | type | default |
 |----------|---------------|------|---------|
-| `--certificates` | `plugins.server.certificates` | string | `undefined`|
+| `--certificates` | `plugins.local.server.certificates` | string | `undefined`|
 
 Allows you to enable https support, the value should be a relative path to a directory containing a **private key file** named `key.pem` and **certificate file** named `cert.pem`.
 
@@ -78,3 +78,24 @@ If you're not sure how to create certificates for local development you can use 
 ```sh
 mkdir -p private/certs && openssl req -x509 -sha256 -nodes -newkey rsa:2048 -days 365 -keyout private/certs/key.pem -out private/certs/cert.pem -subj '/CN=localhost' &> /dev/null
 ```
+
+### **functions-config** 
+| argument | toml property | type | default |
+|----------|---------------|------|---------|
+| - | `plugins.local.functions.config` | string | `functions`|
+
+Allows you to specify which Webpack Configuration should be used based on the configuration [`name` property](https://webpack.js.org/configuration/other-options/#name).
+
+### **functions-source** 
+| argument | toml property | type | default |
+|----------|---------------|------|---------|
+| - | `plugins.local.functions.source` | string | `<empty string>` |
+
+Allows you to specify the base or source directory where your functions are located.
+
+### **functions-files** 
+| argument | toml property | type | default |
+|----------|---------------|------|---------|
+| - | `plugins.local.functions.files` | Array&lt;string&gt; | undefined |
+
+Allows you to specify your functions by their file path, relative to the `plugins.local.functions.source` property.
