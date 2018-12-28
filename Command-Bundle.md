@@ -1,5 +1,3 @@
-# [Prerelease Feature Docs]
-
 The **bundle** command will parse a `netlify.toml` and then set the `entry` and `output` property within the provided Webpack configuration file before attemping compile the codebase.
 
 ### Usage
