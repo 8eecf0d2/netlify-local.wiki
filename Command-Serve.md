@@ -18,6 +18,7 @@ To configure the **serve** command you can use the following relevant [options](
 
  - [`--netlify`](https://github.com/8eecf0d2/netlify-local/wiki/Options#netlify)
  - [`--webpack`](https://github.com/8eecf0d2/netlify-local/wiki/Options#webpack-config)
+ - [`--hmr`](https://github.com/8eecf0d2/netlify-local/wiki/Options#webpack-hmr)
  - [`--context`](https://github.com/8eecf0d2/netlify-local/wiki/Options#context)
  - [`--static`](https://github.com/8eecf0d2/netlify-local/wiki/Options#static-router)
  - [`--lambda`](https://github.com/8eecf0d2/netlify-local/wiki/Options#lambda-router)
