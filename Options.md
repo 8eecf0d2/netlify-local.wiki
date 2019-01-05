@@ -37,6 +37,12 @@ For obvious reasons it is redundant to specify the relative path to the `netlify
 Allows you to specify a webpack configuration file and process your files using a [Webpack compiler](https://webpack.js.org/api/node/#watching).
 
 _There are no plans to support additional build tools._
+### **webpack hmr**
+| argument | toml property | type | default |
+|----------|---------------|------|---------|
+| `-h --hmr` | `plugins.local.webpack.hmr` | string | `undefined`|
+
+Allows you to specify if hmr should be enabled within webpack using the [`webpack-hot-middleware`](https://github.com/webpack-contrib/webpack-hot-middleware) package.
 
 ### **context**
 | argument | toml property | type | default |
